@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Keenwiix Bank</title>
+    <meta name="description" content="Get in touch with Keenwiix Bank. We're here to help." />
+    <link rel="canonical" href="https://keenwiix-bank.github.io/contact.html" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="banking.css" />
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header scrolled" role="banner">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="Homepage">
+                <span class="keenwiix-logo">keenwiix</span>
+                <span class="logo-suffix">Bank</span>
+            </a>
+
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="index.html#features" role="menuitem">Features</a></li>
+                <li role="none"><a href="index.html#pricing" role="menuitem">Pricing</a></li>
+                <li role="none"><a href="index.html#app" role="menuitem">App</a></li>
+                <li role="none"><a href="index.html#about" role="menuitem">About</a></li>
+                <li role="none">
+                    <a href="contact.html" role="menuitem" class="nav-cta">Contact</a>
+                </li>
+            </ul>
+
+            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#app">App</a>
+        <a href="index.html#about">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- ================= CONTACT PAGE ================= -->
+    <main>
+        <section class="contact-page" aria-label="Contact">
+            <div class="contact-card-wrap">
+                <div class="contact-card">
+
+                    <!-- Фото -->
+                    <div class="contact-card-photo">
+                        <img src="avatar.jpeg" alt="Keenwiix Bank" loading="lazy" />
+                    </div>
+
+                    <!-- Логотип -->
+                    <div class="contact-card-logo">
+                        <span class="keenwiix-logo">keenwiix</span>
+                        <span class="logo-suffix">Bank</span>
+                    </div>
+
+                    <!-- Заголовок -->
+                    <h2 class="contact-card-title">We're here to help</h2>
+
+                    <!-- Текст -->
+                    <p class="contact-card-text">
+                        Have questions, ideas or need support?<br />
+                        Reach out to us on Telegram.
+                    </p>
+
+                    <!-- Кнопка Telegram -->
+                    <a href="https://t.me/keenwiix" target="_blank" rel="noopener" class="contact-card-btn">
+                        <i class="fab fa-telegram-plane"></i>
+                        <span>Message on Telegram</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-bottom">
+            <p>&copy; 2026 Keenwiix Bank. Concept project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="banking.js"></script>
+</body>
+</html>
